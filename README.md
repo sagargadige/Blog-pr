@@ -39,9 +39,3 @@ A complete, production-ready blog application built with React, Redux Toolkit, R
 - Reusable UI components
 - Date formatting with date-fns
 
-## 📦 Installation
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/yourusername/blog-app.git
-cd blog-app
